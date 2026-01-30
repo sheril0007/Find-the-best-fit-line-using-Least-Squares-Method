@@ -29,33 +29,28 @@ import numpy as np
 from sklearn.linear_model import LinearRegression
 import matplotlib.pyplot as plt
 
-# Sample data (X = input, y = output)
-X = np.array([1, 2, 3, 4, 5]).reshape(-1, 1)
-y = np.array([2, 4, 5, 4, 5])
+x=np.array([10,20,30,50,52]).reshape(-1,1)
+y=np.array ([12, 14,16,18, 20])
 
-# Create and train the model
-model = LinearRegression()
-model.fit(X, y)
+model=LinearRegression()
+model.fit(x,y)
+y_=model.predict(x)
 
-# Make predictions
-y_pred = model.predict(X)
-
-# Print results
-print("Slope (Coefficient):", model.coef_[0])
+print("Slope:", model.coef_[0])
 print("Intercept:", model.intercept_)
 
-# Plot the data and regression line
-plt.scatter(X, y, color='blue', label='Actual Data')
-plt.plot(X, y_pred, color='red', label='Regression Line')
-plt.xlabel("X")
-plt.ylabel("y")
+plt.scatter(x,y, color='purple', label="actual_Data")
+plt.plot(x,y_, color='green', label="Regression_Line")
+plt.xlabel("X") plt.ylabel("Y")
 plt.legend()
+plt.show()
 ```
 
 
 ## Output:
 
-<img width="701" height="490" alt="image" src="https://github.com/user-attachments/assets/5f323fd0-ed1b-4322-ac23-b66e790572e3" />
+<img width="770" height="616" alt="image" src="https://github.com/user-attachments/assets/73eeea33-f0a9-4fc3-8f2e-21fecee7f42c" />
+
 
 
 
